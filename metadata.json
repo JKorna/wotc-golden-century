@@ -1,0 +1,6 @@
+{
+  "name": "War of the Clans: Golden Century",
+  "description": "Multiplayer grand strategy command console with custom clan setup, drag-and-drop inventory, turn stacking, lore-driven AI, roleplay chat, and tactical battle viewer built on the War of the Clans: Dawn of the Golden Century rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
